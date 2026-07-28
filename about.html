@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html> 
+<head>  
+    <meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- ensures proper display across devices-->
+	<link rel="stylesheet" href="css/styles.css">
+	<title>CV Website</title>
+	<style>
+	.container {
+	display: grid; 
+	grid-template-columns: repeat(1, 1fr); /* makes 1 column*/ 
+	gap: 10px;
+	padding: 10px;
+  }
+  .container > div { 
+	color: black;
+	padding: 10px;
+	font-size: 20px;
+	text-align: left;
+  }
+	</style>
+</head>
+<body>
+	<a id="top"></a>
+    <header>
+    <nav>
+	<div class="topnav"> <!--start of navigation part-->
+	    <div style="float:left" class="logo"><a href="index.html" target="_self" title="Jump to Home page">John Rodis</a></div> <!-- float:left put the logo into the left side separating it from other navigation-->
+        <a href="contact.html" target="_self" title="Jump to Contact page">Contact</a>
+		<a href="experience.html" target="_self" title="Jump to Experience page">Experience</a>
+		<a href="education.html" target="_self" title="Jump to Education page">Education</a>
+		<a href="skill.html" target="_self" title="Jump to Skill page">Skill</a>
+		<a class="active" href="about.html" target="_self" title="Jump to about page">About</a>
+		<a href="index.html" target="_self" title="Jump to Home page">Home</a>
+	</div>
+    </nav>
+    </header>
+	<h1 class="text-center">About me</h1>
+	<div class="container">
+		<div>
+    <h1>Personal Objective</h1>
+	    <p>I aspire to become a skilled game developer and software engineer, creating immersive fantasy worlds where players can escape and find enjoyment. Currently studying at Wintec, I am dedicated to refining my skills and achieving my dream. My goal is to gain valuable industry experience by working with passionate individuals who share my vision for innovation and creativity. Together, I hope to create a game that could one day be considered a masterpiece. By continuosly improving my skills, I aim to develop a game that leaves a lasting impact on the gaming industry, providing players with a world to explore and a refuge from daily stress.</p>
+    </div>
+	<p class="line"></p>
+	<div>
+	<h1>Personal Statement</h1>
+	    <p>I am a friendly and reliable individual who is commited to providing excellent customer service and maintaining a strong workplace focus. I actively listen to instructions and strive to execute tasks to the best of my ability. Dedicated and hardworking, I ensure that every task is completed efficiently. I am also passionate about problem-solving, resolving issues, and assisting customers with their inquiries. Additionally, I enjoy sharing and expanding on ideas, always giving my best effort in every situation.</p>
+	</div>
+	<p class="line"></p>
+	</div>
+		<h1 class="text-center">Interest</h1>
+		<div class="image-container">
+			<div class="item">
+		<img src="images/travelling.jpeg" alt="A picture of me inside the qatar airport next to the big bear">
+		<p>I like to travel</p>
+		</div>
+		<div class="item">
+		<img src="images/Pc.jpg" alt="My pc setup">
+			<p>I like to play online games.</p>
+		</div>
+		</div>
+		<div class="image-container">
+			<div class="item">
+		<img src="images/garden.jpg" alt="A photo of our garden">
+		<p>I like gardening</p>
+		</div>
+		<div class="item">
+		<img src="images/cooking.jpg" alt="A photo of me cooking">
+			<p>I like cooking foods.</p>
+		</div>
+		</div>
+</body>
+<footer class="top">
+	<a href="#top" title="Jump to the top of the page" class="no-underline"><p>Back to the top</p></a> <!--put the user in the top when click-->
+	<p class="text">Email: <a href="mailto:jayjrds08@gmail.com">jayjrds08@gmail.com</a></p>
+	<p class="text">Phone: <a href="tel:0211424129">0211424129</a></p>
+	<p class="text">Copyright &copy; 2025 John Rodis. All Rights Reserved.</p>
+</footer>
+</html>

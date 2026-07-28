@@ -1,0 +1,209 @@
+body { 
+background-color: #edf6f8;
+margin: 0; /* removes gap in the sides */
+font-family: arial;
+} 
+html, body {
+	height: 100%;
+	margin: 0;
+} 
+body {
+    display: flex;
+    flex-direction: column;
+}
+* {
+	box-sizing: border-box; /* includes padding and margin for the website */
+  }
+p { 
+font-size:20px;
+padding-left: 20px;
+padding-right: 10px;
+} 
+h1, h2 { 
+padding-left: 20px;
+padding-right: 10px;
+} 
+.logo {
+	font-size: 3rem;
+	color: blue;
+	font-weight: 800; /* changes how big the text when hovered */
+	transition: 0.5s ease;
+}
+.logo:hover {
+	transform: scale(1.1); /* animate the logo */
+}
+.topnav {
+	overflow: hidden;
+	background-color: #edf6f8;
+}
+.topnav a {
+	float: right; /* put the navigation on the right */
+	display: block;
+	color: black;
+	padding: 14px 16px;
+	text-decoration: none; /* removes underline for links */
+	font-size: 20px; 
+}
+
+.topnav a:hover:not(.active) {
+	/* changes the color when hovering the navigation but not the active one */
+	background-color: #0a102a; 
+	color: white; 
+}
+.active {
+	/* changes the background color of the word that has this class (use for navigation)*/
+	background-color: #b4f1ff; 
+}  
+.blue span {
+	color: #002fbd; /* change colour to blue of specific text using span */
+}
+.grid-container {
+	display: grid; 
+	grid-template-columns: repeat(2, 1fr); /* put the columns in to two */ 
+	gap: 10px;
+	padding: 10px;
+  }
+  .grid-container > div { 
+	color: black;
+	padding: 10px;
+	font-size: 20px;
+	text-align: left;
+  }
+.text-center { 
+	/* for putting the text in the middle of the page */
+text-align: center;
+} 
+.line {
+	border-bottom: 3px solid black;
+	/* gives empty space for the lines so it can line up with text above and below */
+	margin-right: 30px; 
+	margin-left: 20px;
+} 	
+.left_pos {
+	padding-left: 300px; /* for positioning text or images to the left side */
+}
+.button {
+	/* design of the button */
+	display: inline-block;
+	padding: 10px 15px;
+	font-size: 20px;
+	cursor: pointer;
+	text-align: center;
+	text-decoration: none; /* removes underline */
+	outline: none;
+	color: black;
+	background-color: #b4f1ff;
+	border: none;
+	border-radius: 15px;
+	box-shadow: 0 6px #999;
+	margin-left: 16px;
+  }
+  
+  .button:hover { 
+	background-color: #0a102a; /* changes the color when hovered on the button */
+	color: white; 
+}
+  
+  .button:active {
+	background-color: #0a102a;
+	box-shadow: 0 5px #666;
+	transform: translateY(4px); /* gives the animation when clicking the button */
+  }
+
+  footer.top {
+	padding: 1px;
+	width: 100%;
+	background-color: #0a102a;
+	color: white;
+	text-align: center;
+	}
+	/*removes the underline for the links in footer */
+	footer a {
+		text-decoration: none;
+		color: white;
+	}
+	footer {
+		margin-top: auto; /* this pushes the footer to the bottom */
+	}
+	/* design for footer */
+.text {
+	font-size: 15px;
+}
+
+  aside a { 
+	/* use for removing underline for links */
+	text-decoration: none;
+	color: black;
+  }
+  details {
+	margin-bottom: 10px;
+	padding: 10px;
+	transition: background 0.3s ease-in-out;
+  }
+  
+  summary {
+	background-color: #b4f1ff; 
+	color: black; 
+	padding: 10px;
+	font-size: 20px;
+	font-weight: bold;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	border-radius: 5px;
+	transition: background 0.3s ease-in-out, border 0.3s ease-in-out;
+  }
+  
+  summary:hover {
+    background-color: #0a102a; /* dark blue color */
+    color: white;
+  }
+  
+  summary::after {
+	content: "+";
+	font-size: 20px;
+	font-weight: bold;
+  }
+  
+  /* change the + into - when the summary is click */
+  details[open] summary::after {
+	content: "-";
+  }
+  
+  .panel {
+	padding: 10px;
+	background-color: #edf6f8;
+	margin-top: 5px;
+	border-radius: 5px;
+  }
+    /* Style for the container holding image and text */
+    .image-container {
+    display: flex;
+    justify-content: space-between; /* Space between the two items */
+    align-items: center;
+    padding: 20px;
+    margin: 0 auto;
+    max-width: 1200px;
+    }
+
+    /* Style for the individual items (image and text) */
+    .item {
+    width: 48%; /* Set equal width for both image and text */
+    text-align: center; /* Center the text */
+    }
+
+     /* Styling for the image */
+    .item img {
+    width: 100%;
+    height: auto;
+    max-width: 100%; /* Prevent images from exceeding their container */
+    border-radius: 5px; /* adds rounded corners to images */
+    }
+
+    /* Styling for the text below the image */
+    .item p {
+    margin-top: 10px;
+    font-size: 20px;
+    color: black;
+    }
+	

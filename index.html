@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html> 
+<head>
+    <meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- ensures proper display across devices-->
+	<link rel="stylesheet" href="css/styles.css">
+    <title>CV Website</title>
+	<style>
+
+        /*wrap the words into 75% width*/
+    p, h2{ 
+	word-wrap: break-word;
+	} 
+    .grid-container img {
+    border-radius: 50%;
+    width: 65%;
+    height: auto; /*changes height of the image*/
+    display: block;
+    margin-left: 150px; /*this moves the images to be close to the center of the page*/
+    margin-right: 0px;
+    }
+    
+</style>
+</head>
+<body>
+        
+    <header>
+    <nav>
+        <div class="topnav">
+	    <div style="float:left;" class="logo"><a href="index.html" target="_self" title="Jump to Home page">John Rodis</a></div>
+        <a href="contact.html" target="_self" title="Jump to Contact page">Contact</a>
+        <a href="experience.html" target="_self" title="Jump to Experience page">Experience</a> 
+		<a href="education.html" target="_self" title="Jump to Education page">Education</a>
+		<a href="skill.html" target="_self" title="Jump to Skill page">Skill</a>
+		<a href="about.html" target="_self" title="Jump to about page">About</a>
+		<a class="active" href="index.html" target="_self" title="Jump to Home page">Home</a>	
+    </div>
+   </nav>
+    </header>
+	<h1 class="text-center">Introduction</h1>
+    <div class="grid-container">
+        <div>
+        <img src="images/self2.jpg" alt="A photo of myself">
+    </div>
+    <div>
+        <p class="blue" style="font-size: 45px;"><b>Hello I'm <span>John,</span></b></p>
+        <p>I am an aspiring software developer currently studying at Wintec. Originally from the Philippines, I have a passion for coding and enjoy playing games with friends. I also love discovering new things, as expanding my knowledge is both exciting and rewarding.</p>
+		<a href="about.html" target="_self" title="Jump to About content" class="button">Learn more about me</a>
+        </div>
+    </div>
+	<br>
+</body> 
+<footer class="top">
+	<p class="text">Email: <a href="mailto:jayjrds08@gmail.com">jayjrds08@gmail.com</a></p>
+	<p class="text">Phone: <a href="tel:0211424129">0211424129</a></p>
+	<p class="text">Copyright &copy; 2025 John Rodis. All Rights Reserved.</p>
+</footer>      
+</html>	
